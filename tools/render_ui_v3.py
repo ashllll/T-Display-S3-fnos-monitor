@@ -89,7 +89,7 @@ def page_network():
           text(8, 119, "WAN UP", 7, "blue"), text(162, 124, "18.7 Mb/s", 16, anchor="end")]
     a += trend("API RTT 14S  42ms", "orange", fill=False)
     a += tiles([("LAN", "10G LINK", "blue"), ("WIFI", "-48dBm", "cyan")])
-    a += [text(8, 272, "192.168.9.23", 7, "dim"), text(162, 272, "LIVE", 7, "green", "end")]
+    a += [text(8, 272, "192.0.2.23", 7, "dim"), text(162, 272, "LIVE", 7, "green", "end")]
     return a
 
 
