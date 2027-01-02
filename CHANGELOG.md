@@ -16,6 +16,7 @@
 
 ### Changed
 
+- 停用 `.github/dependabot.yml` 中已停用工作流对应的 `github-actions` 版本更新配置，保留 `pip` 依赖更新、安全告警与原有工作流文件。
 - 移除离线演示模式；缺少 `include/local_config.h` 时编译明确失败，固件只连接真实 `fnos-exporter`。
 - 轮询周期从 5 秒缩短到 1 秒，趋势历史窗口同步为 14 秒。
 - 页面切换沿用弹簧动画，遥测更新不再阻塞动画。
