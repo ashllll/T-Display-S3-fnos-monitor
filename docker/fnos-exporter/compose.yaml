@@ -4,9 +4,9 @@ services:
     container_name: fnos-exporter
     restart: unless-stopped
     environment:
-      FNOS_HOST: "192.168.9.23:5666"
-      FNOS_USER: "请在飞牛界面中填写管理员用户名"
-      FNOS_PASSWORD: "请在飞牛界面中填写管理员密码"
-      FNOS_LOG_LEVEL: "INFO"
+      FNOS_HOST: "${FNOS_HOST:?set FNOS_HOST}"
+      FNOS_USER: "${FNOS_USER:?set FNOS_USER}"
+      FNOS_PASSWORD: "${FNOS_PASSWORD:?set FNOS_PASSWORD}"
+      FNOS_LOG_LEVEL: "${FNOS_LOG_LEVEL:-INFO}"
     ports:
-      - "192.168.9.23:9100:9100"
+      - "${BIND_ADDR:-127.0.0.1}:9100:9100"

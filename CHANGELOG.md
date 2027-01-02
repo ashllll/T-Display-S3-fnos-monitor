@@ -5,6 +5,8 @@
 
 ## [Unreleased]
 
+- chore(security): redact legacy local paths and parameterize private LAN defaults.
+
 ### Added
 
 - 1 秒实时遥测：独立采集任务流式解析 `fnos-exporter` 的 `/metrics`，请求不阻塞按键与页面动画，耗时超过周期时从完成后重新计时。
