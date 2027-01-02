@@ -602,7 +602,7 @@ void drawNetwork(TFT_eSprite &canvas) {
   drawMetricTile(canvas, 8, 211, 73, "LAN", lan_value);
   const String wifi_value = wifi_active ? String(WiFi.RSSI()) + "dBm" : "--dBm";
   drawMetricTile(canvas, 89, 211, 73, "WIFI", wifi_value);
-  drawEdgePair(canvas, FNOS_HOST[0] ? String(FNOS_HOST) : String("192.168.9.23"),
+  drawEdgePair(canvas, FNOS_HOST[0] ? String(FNOS_HOST) : String("(unconfigured)"),
                trustLabel(), 266, color.dim, trustColor());
   drawFooter(canvas, Page::Network);
 }

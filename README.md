@@ -25,7 +25,7 @@ pio run -e fnos_monitor
 cp include/local_config.example.h include/local_config.h
 ```
 
-然后在 `local_config.h` 中填写 Wi-Fi，并将 `FNOS_HOST` 指向局域网内的 `fnos-exporter`（当前部署示例为 `192.168.9.23:9100`）。固件直接流式解析 `/metrics`，不依赖此前不可用的 `/api/system/info` JSON 接口。Docker 部署模板位于 `docker/fnos-exporter/compose.yaml`。
+然后在 `local_config.h` 中填写 Wi-Fi，并将 `FNOS_HOST` 指向局域网内的 `fnos-exporter`（当前部署示例为 `192.0.2.23:9100`）。固件直接流式解析 `/metrics`，不依赖此前不可用的 `/api/system/info` JSON 接口。Docker 部署模板位于 `docker/fnos-exporter/compose.yaml`。
 
 ## UI 方向
 
